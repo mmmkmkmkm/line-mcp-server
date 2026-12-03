@@ -1,5 +1,16 @@
 # line-mcp
 
+> [!IMPORTANT]
+> **This is an unofficial, temporary fork of [stickerdaniel/line-mcp-server](https://github.com/stickerdaniel/line-mcp-server).** It is v0.4.1 plus one change: the fix from [stickerdaniel/line-mcp-server#71](https://github.com/stickerdaniel/line-mcp-server/pull/71) by Hans Hsieh, which sets `legy: { encrypted: false }` so login and sync work while LINE's `/enc` gateway returns empty HTTP 404s ([evex-dev/linejs#280](https://github.com/evex-dev/linejs/issues/280)). The version is `0.4.1-legyfix.1`.
+>
+> Install it from this fork's [release](https://github.com/mmmkmkmkm/line-mcp-server/releases/tag/v0.4.1-legyfix.1):
+>
+> ```bash
+> npm i -g https://github.com/mmmkmkmkm/line-mcp-server/releases/download/v0.4.1-legyfix.1/line-mcp-server-0.4.1-legyfix.1.tgz
+> ```
+>
+> Once upstream releases a version with the fix, switch back with `npm i -g line-mcp-server@latest` and `line-mcp install`. Please report problems in this fork, not upstream. All credit for line-mcp goes to its author; this fork only carries the patch.
+
 <p align="left">
   <a href="https://www.npmjs.com/package/line-mcp-server"><img src="https://img.shields.io/npm/v/line-mcp-server?color=blue" alt="npm"></a>
   <a href="https://github.com/stickerdaniel/line-mcp-server/actions/workflows/ci.yml"><img src="https://github.com/stickerdaniel/line-mcp-server/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
